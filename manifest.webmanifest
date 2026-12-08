@@ -1,0 +1,17 @@
+{
+  "name": "같은날 — 5년 일기",
+  "short_name": "같은날",
+  "description": "같은 날짜를 5년 동안 한 페이지에 쌓아 가는 일기",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EFEBE2",
+  "theme_color": "#EFEBE2",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
