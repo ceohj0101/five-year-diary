@@ -1,6 +1,6 @@
 /* 같은날 — 오프라인에서도 앱 화면이 열리도록 앱 파일만 보관한다.
  * GitHub API(일기 데이터) 요청은 절대 가로채거나 보관하지 않는다. */
-const CACHE = 'gatnal-1.0.0';
+const CACHE = 'gatnal-1.0.1';
 const SHELL = ['./', './index.html', './app.css', './app.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

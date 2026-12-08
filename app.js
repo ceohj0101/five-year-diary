@@ -5,7 +5,7 @@
  */
 'use strict';
 
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.0.1';
 const DEFAULT_REPO = 'ceohj0101/five-year-diary-data';
 const NEW_REPO_URL = 'https://github.com/new?name=five-year-diary-data&visibility=private&description=' + encodeURIComponent('같은날 5년 일기 데이터 (비공개)');
 const TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new?name=' + encodeURIComponent('같은날 일기') + '&description=' + encodeURIComponent('같은날 5년 일기 동기화 전용') + '&expires_in=366&contents=write';
